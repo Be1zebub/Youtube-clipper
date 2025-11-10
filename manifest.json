@@ -1,0 +1,25 @@
+{
+	"manifest_version": 3,
+	"name": "YouTube clipper",
+	"version": "0.1.0",
+	"description": "Record clips directly in the YouTube player.",
+	"content_scripts": [
+		{
+			"matches": ["https://www.youtube.com/*"],
+			"js": [
+				"deps/gif.js",
+				"deps/toastify.js",
+				"src/debug-ui.js",
+				"src/content.js"
+			],
+			"css": ["deps/toastify.css", "src/debug-ui.css", "src/content.css"],
+			"run_at": "document_idle"
+		}
+	],
+	"web_accessible_resources": [
+		{
+			"resources": ["deps/gif.worker.js"],
+			"matches": ["https://www.youtube.com/*"]
+		}
+	]
+}

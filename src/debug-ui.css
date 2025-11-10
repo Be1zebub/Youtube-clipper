@@ -1,0 +1,166 @@
+#yt-clipper-debug {
+	display: none;
+}
+
+#yt-clipper-debug-buttons {
+	position: absolute;
+	top: 0;
+	right: 16px;
+	z-index: 1;
+}
+
+#yt-clipper-debug-hide,
+#yt-clipper-debug-expand,
+#yt-clipper-debug-clear {
+	cursor: pointer;
+	background-color: transparent;
+	border: 1px solid transparent;
+	display: inline-block;
+	vertical-align: middle;
+	font-size: 1em;
+	font-weight: bold;
+	font-family: Arial, sans-serif;
+	padding: 8px;
+}
+
+#yt-clipper-debug-hide {
+	font-size: 1.3em;
+}
+
+#yt-clipper-debug-expand {
+	font-size: 1.1em;
+}
+
+html.yt-clipper-debugmode-on #yt-clipper-debug {
+	color: #eee;
+	background-color: #111;
+	background-color: rgba(0, 0, 0, 0.7);
+	text-shadow: 0 0 2px #000;
+	font-family: Consolas, "Courier New", Courier, monospace;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: auto;
+	right: initial;
+	width: auto;
+	min-width: 25%;
+	max-width: 40%;
+	height: 100%;
+	visibility: visible;
+	display: block;
+	z-index: 1099;
+}
+
+html.yt-clipper-debugmode-on #yt-clipper-debug-msg {
+	height: 100%;
+	width: 100%;
+	-ms-word-wrap: break-word;
+	word-wrap: break-word;
+	overflow: auto;
+}
+
+html.yt-clipper-debugmode-on #yt-clipper-debug.yt-clipper-debug-right {
+	left: auto;
+	left: initial;
+	right: 0;
+}
+
+html.yt-clipper-debug-show-small #yt-clipper-debug {
+	position: fixed;
+	width: 100%;
+	max-width: 100%;
+	height: 45%;
+	top: auto;
+	top: initial;
+	bottom: 0;
+}
+
+html.yt-clipper-debug-show-small #yt-clipper-debug.yt-clipper-debug-right {
+	top: 0;
+	bottom: auto;
+	bottom: initial;
+}
+
+html.yt-clipper-debugmode-on.yt-clipper-debug-expanded #yt-clipper-debug {
+	width: 100%;
+	max-width: 100%;
+	height: 100%;
+}
+
+body:not([data-yt-clipper-debug-visible="true"]) #yt-clipper-debug {
+	display: none !important;
+}
+
+.yt-clipper-debug-object {
+	color: white;
+}
+
+.yt-clipper-debug-function {
+	color: magenta;
+}
+
+.yt-clipper-debug-error {
+	color: red;
+}
+
+.yt-clipper-debug-string {
+	color: lightblue;
+}
+
+.yt-clipper-debug-boolean {
+	color: lightgreen;
+}
+
+.yt-clipper-debug-date {
+	color: pink;
+}
+
+.yt-clipper-debug-number {
+	color: yellow;
+}
+
+.yt-clipper-debug-text {
+	color: lightgray;
+}
+
+.yt-clipper-debug-array {
+	color: orange;
+}
+
+.yt-clipper-debug-bigint {
+	color: limegreen;
+}
+
+.yt-clipper-debug-symbol {
+	color: hotpink;
+}
+
+.yt-clipper-debug-regexp {
+	color: cyan;
+}
+
+.yt-clipper-debug-timestamp {
+	color: #ccc;
+	font-size: 1.2rem;
+	padding-left: 1rem;
+}
+
+#yt-clipper-debug-msg {
+	font-size: 1.5rem;
+}
+
+.yt-clipper-debug-button {
+	color: #d8d8d8;
+	transition: color 0.2s;
+	cursor: pointer;
+}
+
+.yt-clipper-debug-button:hover {
+	color: #fff;
+}
+
+.yt-clipper-debug-button svg {
+	fill: currentColor;
+	width: 1.5rem;
+	height: 1.5rem;
+}

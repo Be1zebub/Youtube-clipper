@@ -1,0 +1,66 @@
+.yt-clipper-button {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	color: #fff;
+	cursor: pointer;
+}
+
+.yt-clipper-button svg {
+	padding: 10px !important;
+	width: 100%;
+	height: auto;
+	box-sizing: border-box;
+	fill: currentColor;
+}
+
+.yt-clipper-button.yt-clipper-active {
+	color: #ff4444;
+}
+
+.yt-clipper-tooltip {
+	position: fixed;
+	display: none;
+	flex-direction: row;
+	gap: 4px;
+	background: rgba(28, 28, 28, 0.95);
+	border-radius: 4px;
+	padding: 4px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+	z-index: 999999;
+	pointer-events: auto;
+}
+
+.yt-clipper-format-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: none;
+	background: transparent;
+	color: rgba(255, 255, 255, 0.7);
+	cursor: pointer;
+	border-radius: 2px;
+	transition: all 0.2s;
+}
+
+.yt-clipper-format-btn:hover {
+	background: rgba(255, 255, 255, 0.1);
+	color: #fff;
+}
+
+.yt-clipper-format-btn.active {
+	background: rgba(255, 255, 255, 0.2);
+	color: #fff;
+}
+
+.yt-clipper-format-btn svg {
+	width: 18px;
+	height: 18px;
+	fill: currentColor;
+}
