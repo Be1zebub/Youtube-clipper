@@ -6,6 +6,8 @@ Chrome extension to record short clips from YouTube videos directly in the playe
 - To choose format hover capture button
 - Debug UI toggle (right-click the record button)
 
+<video src="https://github.com/Be1zebub/Youtube-clipper/raw/refs/heads/master/demo.mp4" controls></video>
+
 ## Installation
 
 1. Clone or download this repo
